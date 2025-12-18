@@ -1,0 +1,8 @@
+./venv
+./VAERSData
+./data_archival_files
+./unprocessed_data_files
+.env
+/VAERSData/
+/unprocessed_data_files/
+/data_archival_files/
